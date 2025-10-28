@@ -31,7 +31,7 @@ O projeto segue o padrão **MVC (Model–View–Controller)**:
 
 ## 🖥️ Interface (JavaFX)
 
-### 📊 Top 5 Moedas Mais Valorizadas
+### 📊 Top 5 Moedas Mais Populares
 
 <img width="479" height="365" alt="cotacaopng" src="https://github.com/user-attachments/assets/41267f7d-7f41-4391-bfae-8be164347b75" />
 
