@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/23" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="one.oracle.desafio.conversor_de_moeda.ui.CurrencyFxController"
+            prefWidth="600" prefHeight="420">
+
+    <!-- Topo: título + lista top 5 -->
+    <top>
+        <VBox spacing="6" BorderPane.alignment="CENTER">
+            <children>
+                <Label text="Cotação das Moedas Mais Buscadas (base USD)" style="-fx-font-weight: bold; -fx-font-size: 14;" />
+                <ListView fx:id="top5List" prefHeight="120"/>
+            </children>
+            <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+        </VBox>
+    </top>
+
+    <!-- Centro: formulário -->
+    <center>
+        <GridPane hgap="8" vgap="10">
+            <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+            <columnConstraints>
+                <ColumnConstraints percentWidth="30"/>
+                <ColumnConstraints percentWidth="70"/>
+            </columnConstraints>
+
+            <children>
+                <Label text="De:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="fromCombo" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Para:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="toCombo" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Valor:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <TextField fx:id="amountField" text="100" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                <Button fx:id="convertButton" text="Converter" GridPane.rowIndex="3" GridPane.columnIndex="0" GridPane.columnSpan="2"/>
+
+                <Label fx:id="resultLabel" text="" GridPane.rowIndex="4" GridPane.columnIndex="0" GridPane.columnSpan="2"
+                       style="-fx-font-weight: bold; -fx-alignment: center;"/>
+            </children>
+        </GridPane>
+    </center>
+</BorderPane>

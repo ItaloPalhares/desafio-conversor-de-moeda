@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: conversor-de-moeda
+
+
+exchangerate:
+  api:
+    base-url: https://v6.exchangerate-api.com/v6
+    APIkey: ${EXCHANGE_API_KEY}
+
